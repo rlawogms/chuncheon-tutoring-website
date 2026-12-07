@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chuncheon-tutoring.co.kr/sitemap.xml
